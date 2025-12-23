@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 const projectSchema = new mongoose.Schema({
-  productName: { type: String, required: true },
+  name: { type: String, required: true },
   category: {
     type: String,
     enum: ["app", "website", "software", "other"],
