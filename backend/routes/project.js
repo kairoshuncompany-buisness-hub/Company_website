@@ -15,7 +15,8 @@ router.get("/", getProjects);
 router.get("/:id", getProjectById);
 
 // Protected: create/update/delete (admin). Use upload.single('profileImage') to attach image
-router.post("/", auth, upload.single("profileImage"), createProject);
+router.post("/", upload.single("profileImage"), createProject);
+
 router.put("/:id", auth, upload.single("profileImage"), updateProject);
 router.delete("/:id", auth, deleteProject);
 

@@ -4,7 +4,7 @@ const Project = require("../models/Project");
 exports.createProject = async (req, res) => {
   try {
     const {
-      productName,
+      name,
       category = "other",
       problemStatement,
       solution,
@@ -27,7 +27,7 @@ exports.createProject = async (req, res) => {
     }
 
     const projectData = {
-      productName,
+      name,
       category,
       problemStatement,
       solution,
@@ -84,7 +84,7 @@ exports.updateProject = async (req, res) => {
     // only allow admin who created it or any admin? Right now any authenticated admin
     // Update fields if present
     const up = {};
-    const fields = ["productName", "category", "problemStatement", "solution", "liveLink"];
+    const fields = ["name", "category", "problemStatement", "solution", "liveLink"];
     fields.forEach(f => {
       if (req.body[f] !== undefined) up[f] = req.body[f];
     });

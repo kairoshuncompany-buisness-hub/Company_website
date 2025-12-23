@@ -174,9 +174,9 @@ export default function Admin() {
                 required
               >
                 <option value="">Select Category</option>
-                <option value="App">App</option>
-                <option value="Website">Website</option>
-                <option value="Software">Software</option>
+                <option value="app">App</option>
+<option value="website">Website</option>
+<option value="software">Software</option>
               </select>
             </div>
 
